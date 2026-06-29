@@ -1,0 +1,22 @@
+[
+ {
+  "id": 1,
+  "title": "Reset Password",
+  "content": "Follow these steps to reset your password."
+  },
+  {
+  "id": 2,
+  "title": "VPN Troubleshooting",
+  "content": "Fix VPN connection issues and timeouts."
+  },
+  {
+  "id": 3,
+  "title": "Printer Setup",
+  "content": "Install and configure your printer."
+  },
+  {
+  "id": 4,
+  "title": "MFA Enrollment",
+  "content": "Set up multi-factor authentication."
+  }
+]
